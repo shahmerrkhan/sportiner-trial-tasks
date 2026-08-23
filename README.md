@@ -74,3 +74,4 @@ Both functions were tested manually with the example calls above, covering a suc
 
 AI was used to help write the initial implementation and to explain concepts (async/await, Promises, TypeScript interfaces) along the way. Validation logic, the success/skipped/failed structure, and error-handling decisions were reviewed and understood before submission.
 
+Submitted for review.
